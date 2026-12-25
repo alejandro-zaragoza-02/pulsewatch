@@ -1,0 +1,32 @@
+# Local overrides and sensitive files
+.env
+.env.*
+!.env.example
+.codex/config.local.toml
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Editor and OS artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# JavaScript, Java and common builds
+node_modules/
+dist/
+build/
+target/
+coverage/
+*.log

@@ -1,0 +1,10 @@
+# Project defaults. Codex loads this only for trusted projects.
+# Leave model selection to the user's global config; availability varies by account.
+model_reasoning_effort = "medium"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+web_search = "cached"
+
+# Network remains restricted. Optional MCP integrations are documented separately.
+[sandbox_workspace_write]
+network_access = false
